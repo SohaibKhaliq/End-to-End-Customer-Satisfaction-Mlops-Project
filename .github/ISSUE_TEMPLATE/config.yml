@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 💬 GitHub Discussions
+    url: https://github.com/SohaibKhaliq/End-to-End-Customer-Satisfaction-Mlops-Project/discussions
+    about: Please ask and answer questions here
+  - name: 📖 Documentation
+    url: https://github.com/SohaibKhaliq/End-to-End-Customer-Satisfaction-Mlops-Project#readme
+    about: Check the README for documentation
+  - name: 🔒 Security Issues
+    url: https://github.com/SohaibKhaliq/End-to-End-Customer-Satisfaction-Mlops-Project/security/policy
+    about: Please report security vulnerabilities privately
